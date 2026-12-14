@@ -2531,6 +2531,404 @@
   },
   {
     "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "What is a chemical change?",
+    "feedback": "In a chemical change, atoms rearrange to form substances with different chemical identities. Source: Topic Nine Test Review, chemical change.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "A change that forms one or more new substances",
+      "A change only in size or shape",
+      "Any change in location",
+      "Any mixture of two materials"
+    ],
+    "correct_answer": "A change that forms one or more new substances"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "What is a physical change?",
+    "feedback": "The substance keeps its chemical identity even if its size, shape, or state changes. Source: Topic Nine Test Review, physical change.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "A change in form or state without forming a new substance",
+      "A change that always makes a new substance",
+      "A change that destroys atoms",
+      "A change that always gives off light"
+    ],
+    "correct_answer": "A change in form or state without forming a new substance"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "What is a mixture?",
+    "feedback": "Mixture components can be present in different amounts and can be separated by physical methods. Source: Topic Nine Test Review, mixture.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Two or more substances physically combined, with each keeping its chemical identity",
+      "A single new substance formed by chemical bonds",
+      "Only one kind of atom",
+      "A substance that cannot be separated by physical methods"
+    ],
+    "correct_answer": "Two or more substances physically combined, with each keeping its chemical identity"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Salt water is uniform throughout after the salt dissolves. What kind of mixture is it?",
+    "feedback": "Homogeneous means uniform composition throughout. It can still contain more than one substance, such as salt and water. Source: Topic Nine Test Review, types of mixtures.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Homogeneous mixture",
+      "Heterogeneous mixture",
+      "A pure element",
+      "A new compound called saltwater"
+    ],
+    "correct_answer": "Homogeneous mixture"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Trail mix has visibly different pieces and is not uniform throughout. What kind of mixture is it?",
+    "feedback": "Heterogeneous mixtures have a nonuniform composition. Both kinds of mixtures contain multiple substances. Source: Topic Nine Test Review, types of mixtures.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Heterogeneous mixture",
+      "Homogeneous mixture",
+      "A pure element",
+      "A single chemical compound"
+    ],
+    "correct_answer": "Heterogeneous mixture"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Sand and iron filings are mixed together without reacting. What type of change is this?",
+    "feedback": "Simply mixing these materials forms no new substance. Combining materials that actually react would be a chemical change. Source: Topic Nine Test Review, mixtures and changes.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Physical change",
+      "Chemical change",
+      "Decomposition reaction",
+      "Synthesis reaction"
+    ],
+    "correct_answer": "Physical change"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Which kind of change involves rearranging atoms by breaking and forming chemical bonds?",
+    "feedback": "Chemical reactions rearrange bonds and form products. Atoms are conserved. Source: Topic Nine Test Review, chemical bonds.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Chemical change",
+      "A change in shape only",
+      "A change in location only",
+      "A physical mixture with no reaction"
+    ],
+    "correct_answer": "Chemical change"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "What is an exothermic reaction?",
+    "feedback": "Exothermic reactions transfer heat out to the surroundings. They may still require activation energy to start. Source: Topic Nine Test Review, exothermic reactions.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "A reaction that releases heat to its surroundings",
+      "A reaction that absorbs heat from its surroundings",
+      "A reaction that needs no starting energy",
+      "A reaction that cannot form products"
+    ],
+    "correct_answer": "A reaction that releases heat to its surroundings"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "What is an endothermic reaction?",
+    "feedback": "Endothermic reactions take in heat. The surroundings can cool as heat is absorbed. Source: Topic Nine Test Review, endothermic reactions.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "A reaction that absorbs heat from its surroundings",
+      "A reaction that releases heat to its surroundings",
+      "A reaction with no energy transfer",
+      "A reaction that only changes shape"
+    ],
+    "correct_answer": "A reaction that absorbs heat from its surroundings"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "What is the energy barrier that must be overcome to start a chemical reaction called?",
+    "feedback": "Reacting particles need enough energy for a successful reaction. A spark can help start combustion. Source: Topic Nine Test Review, starting a reaction.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Activation energy",
+      "Sound energy",
+      "Mass number",
+      "A precipitate"
+    ],
+    "correct_answer": "Activation energy"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Which observation establishes that a chemical change has occurred?",
+    "feedback": "New substance formation defines a chemical change. Clues such as bubbles or temperature change alone are not proof: boiling water also makes bubbles. Source: Topic Nine Test Review, chemical-change checklist and certain evidence.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "A new substance with a different chemical identity has formed",
+      "The material changed size",
+      "The material changed state",
+      "Bubbles appeared, with no other information"
+    ],
+    "correct_answer": "A new substance with a different chemical identity has formed"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "What is a precipitate in a chemical reaction?",
+    "feedback": "A precipitation reaction produces a new solid that does not stay dissolved. Source: Topic Nine Test Review, precipitate.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "An insoluble solid that forms from a solution",
+      "Any gas that escapes a liquid",
+      "A liquid changing into a gas",
+      "An unchanged solid placed into water"
+    ],
+    "correct_answer": "An insoluble solid that forms from a solution"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Which set of changes can generally speed up a reaction when appropriate for its reactants?",
+    "feedback": "Warmer particles and greater concentration often increase successful collisions. Smaller solid pieces expose more surface; a catalyst lowers the activation barrier. Source: Topic Nine Test Review, reaction speed.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Raise temperature, increase concentration, expose more solid surface, or add a suitable catalyst",
+      "Lower temperature and hide the reacting surfaces",
+      "Dilute the reactants and remove a catalyst",
+      "Only change the container’s color"
+    ],
+    "correct_answer": "Raise temperature, increase concentration, expose more solid surface, or add a suitable catalyst"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Which describes an open system and gives an example?",
+    "feedback": "Water vapor leaves the open pot, and heat can enter or leave. Source: Topic Nine Test Review, open systems.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Matter and energy can cross its boundary, such as an uncovered pot of boiling water",
+      "Matter cannot cross its boundary, such as a sealed bottle",
+      "Nothing can cross its boundary, such as an imaginary perfectly insulated box",
+      "It must be cold, such as an ice cube"
+    ],
+    "correct_answer": "Matter and energy can cross its boundary, such as an uncovered pot of boiling water"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Which describes a closed system and gives an example?",
+    "feedback": "Closed means closed to matter transfer, not necessarily to heat transfer. Source: Topic Nine Test Review, closed systems.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Matter stays inside, but energy can transfer, such as a tightly sealed bottle warming in a room",
+      "Matter and energy freely cross, such as an uncovered pot",
+      "No matter or energy can ever cross, such as an ideal isolated system",
+      "Only gases can cross, such as an open jar"
+    ],
+    "correct_answer": "Matter stays inside, but energy can transfer, such as a tightly sealed bottle warming in a room"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "In a chemical equation, what are the starting substances on the LEFT of the reaction arrow called?",
+    "feedback": "Reactants are used at the start of a reaction. The handout uses an equals sign where chemical equations normally use an arrow. Source: Topic Nine Test Review, reactants.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Reactants",
+      "Products",
+      "Precipitates",
+      "Catalysts in every case"
+    ],
+    "correct_answer": "Reactants"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "In a chemical equation, what are the substances formed on the RIGHT of the reaction arrow called?",
+    "feedback": "Products are the substances formed by the reaction. Source: Topic Nine Test Review, products.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Products",
+      "Reactants",
+      "Mixtures in every case",
+      "Activation energy"
+    ],
+    "correct_answer": "Products"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "As written in the guide: 2CaO → Ca₂ + O₂. Choose BOTH its reaction pattern and whether its atom counts are balanced. Work out the counts on paper first.",
+    "feedback": "One reactant splits into multiple products. Left: Ca = 2, O = 2. Right: Ca = 2, O = 2. This is balanced AS WRITTEN, but Ca₂ is an unusual formula for elemental calcium; ordinary calcium is written Ca. This question tests the supplied symbols, not whether the proposed reaction occurs. Source: Topic Nine Test Review, equation practice.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Synthesis — balanced",
+      "Synthesis — not balanced",
+      "Decomposition — balanced",
+      "Decomposition — not balanced",
+      "Replacement — balanced",
+      "Replacement — not balanced"
+    ],
+    "correct_answer": "Decomposition — balanced"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "As written in the guide: NaCl + KBr → KCl + NaBr. Choose BOTH its reaction pattern and whether its atom counts are balanced. Work out the counts on paper first.",
+    "feedback": "The written pattern exchanges partners (double replacement). Left and right each have Na = 1, Cl = 1, K = 1, Br = 1. A balanced pattern does not by itself establish that a reaction actually occurs when these salts are mixed. Source: Topic Nine Test Review, equation practice.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Synthesis — balanced",
+      "Synthesis — not balanced",
+      "Decomposition — balanced",
+      "Decomposition — not balanced",
+      "Replacement — balanced",
+      "Replacement — not balanced"
+    ],
+    "correct_answer": "Replacement — balanced"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "As written in the guide: Al + O₂ → Al₂O₃. Choose BOTH its reaction pattern and whether its atom counts are balanced. Work out the counts on paper first.",
+    "feedback": "Multiple reactants combine into one product. Left: Al = 1, O = 2. Right: Al = 2, O = 3. Balanced: 4Al + 3O₂ → 2Al₂O₃. Change coefficients, not the formulas’ subscripts. Source: Topic Nine Test Review, equation practice.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Synthesis — balanced",
+      "Synthesis — not balanced",
+      "Decomposition — balanced",
+      "Decomposition — not balanced",
+      "Replacement — balanced",
+      "Replacement — not balanced"
+    ],
+    "correct_answer": "Synthesis — not balanced"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "As written in the guide: CaCO₃ → CaO + CO₂. Choose BOTH its reaction pattern and whether its atom counts are balanced. Work out the counts on paper first.",
+    "feedback": "One reactant splits into multiple products. Left: Ca = 1, C = 1, O = 3. Right: Ca = 1, C = 1, O = 1 + 2 = 3. Source: Topic Nine Test Review, equation practice.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Synthesis — balanced",
+      "Synthesis — not balanced",
+      "Decomposition — balanced",
+      "Decomposition — not balanced",
+      "Replacement — balanced",
+      "Replacement — not balanced"
+    ],
+    "correct_answer": "Decomposition — balanced"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "As written in the guide: Zn + HCl → ZnCl₂ + H₂. Choose BOTH its reaction pattern and whether its atom counts are balanced. Work out the counts on paper first.",
+    "feedback": "Zinc replaces hydrogen (single replacement). Left: Zn = 1, H = 1, Cl = 1. Right: Zn = 1, H = 2, Cl = 2. Balanced: Zn + 2HCl → ZnCl₂ + H₂. Source: Topic Nine Test Review, equation practice.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Synthesis — balanced",
+      "Synthesis — not balanced",
+      "Decomposition — balanced",
+      "Decomposition — not balanced",
+      "Replacement — balanced",
+      "Replacement — not balanced"
+    ],
+    "correct_answer": "Replacement — not balanced"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "As written in the guide: CaCl₂ → Ca + Cl. Choose BOTH its reaction pattern and whether its atom counts are balanced. Work out the counts on paper first.",
+    "feedback": "One reactant splits into multiple products. Left: Ca = 1, Cl = 2. Right: Ca = 1, Cl = 1. The guide writes Cl, so count it as one here. Elemental chlorine is normally Cl₂; the chemically appropriate product formula gives CaCl₂ → Ca + Cl₂. Correcting a mistaken formula is different from balancing an equation by changing coefficients. Source: Topic Nine Test Review, equation practice.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Synthesis — balanced",
+      "Synthesis — not balanced",
+      "Decomposition — balanced",
+      "Decomposition — not balanced",
+      "Replacement — balanced",
+      "Replacement — not balanced"
+    ],
+    "correct_answer": "Decomposition — not balanced"
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "As written in the guide: MgCl₂ + AlBr₃ → AlCl₃ + MgBr₂. Choose BOTH its reaction pattern and whether its atom counts are balanced. Work out the counts on paper first.",
+    "feedback": "The written pattern exchanges partners (double replacement). Left: Mg = 1, Cl = 2, Al = 1, Br = 3. Right: Mg = 1, Cl = 3, Al = 1, Br = 2. Balanced atom counts: 3MgCl₂ + 2AlBr₃ → 2AlCl₃ + 3MgBr₂. This classifies the written pattern without claiming it necessarily occurs in solution. Source: Topic Nine Test Review, equation practice.",
+    "image": null,
+    "image_alt": null,
+    "type": "Single Choice",
+    "options": [
+      "Synthesis — balanced",
+      "Synthesis — not balanced",
+      "Decomposition — balanced",
+      "Decomposition — not balanced",
+      "Replacement — balanced",
+      "Replacement — not balanced"
+    ],
+    "correct_answer": "Replacement — not balanced"
+  },
+  {
+    "subject": "Science",
     "section": "Matter — Solids, Liquids & Gases",
     "question": "Match each state of matter to its shape and volume.",
     "feedback": "Solids keep shape and volume. Liquids keep volume but take the container’s shape. Gases have neither a fixed shape nor a fixed volume. Source: Vocabulary 1; Practice 1, questions 10–13.",
@@ -3242,6 +3640,156 @@
       {
         "term": "Beryllium-9: atomic number 4",
         "match": "4 electrons and 5 neutrons"
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Match each example to the explanation of its change.",
+    "feedback": "Rusting and burning are two chemical changes. Melting and cutting are two physical changes. Source: Topic Nine Test Review, examples of chemical and physical changes.",
+    "image": null,
+    "image_alt": null,
+    "type": "Matching",
+    "pairs": [
+      {
+        "term": "Iron rusting",
+        "match": "Chemical: iron reacts to form rust"
+      },
+      {
+        "term": "Wood burning",
+        "match": "Chemical: combustion forms new substances"
+      },
+      {
+        "term": "Ice melting",
+        "match": "Physical: solid water becomes liquid water"
+      },
+      {
+        "term": "Paper being cut",
+        "match": "Physical: size and shape change without a new substance"
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Match each chemical reaction example to its energy transfer.",
+    "feedback": "Combustion releases heat. Thermal decomposition of calcium carbonate absorbs heat. Neither example is just a change of state. Source: Topic Nine Test Review, examples of exothermic and endothermic reactions.",
+    "image": null,
+    "image_alt": null,
+    "type": "Matching",
+    "pairs": [
+      {
+        "term": "Wood burning and warming the surroundings",
+        "match": "Exothermic: releases heat"
+      },
+      {
+        "term": "Calcium carbonate breaking down into calcium oxide and carbon dioxide while absorbing heat",
+        "match": "Endothermic: absorbs heat"
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Match each reaction type to its definition and general pattern.",
+    "feedback": "The guide uses replacement as a broad category covering both single replacement and double replacement. The equation questions provide examples. Source: Topic Nine Test Review, reaction-type definitions.",
+    "image": null,
+    "image_alt": null,
+    "type": "Matching",
+    "pairs": [
+      {
+        "term": "Synthesis",
+        "match": "Two or more reactants combine: A + B → AB"
+      },
+      {
+        "term": "Decomposition",
+        "match": "One compound breaks down: AB → A + B"
+      },
+      {
+        "term": "Replacement",
+        "match": "An element replaces another, or compounds exchange partners: A + BC → AC + B, or AB + CD → AD + CB"
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Count the atoms and match each formula to its totals.",
+    "feedback": "A subscript counts atoms of the element before it. No subscript means 1. A coefficient multiplies every atom in the formula: 2H₂O has 2 × 2 H and 2 × 1 O. Source: Topic Nine Test Review, atom-counting practice.",
+    "image": null,
+    "image_alt": null,
+    "type": "Matching",
+    "pairs": [
+      {
+        "term": "H₂O",
+        "match": "H = 2, O = 1"
+      },
+      {
+        "term": "2H₂O",
+        "match": "H = 4, O = 2"
+      },
+      {
+        "term": "OH₄S₃",
+        "match": "O = 1, H = 4, S = 3"
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Match each expression to its atom counts.",
+    "feedback": "The coefficient 3 multiplies both subscripts: Fe = 3 × 3 = 9 and N = 3 × 2 = 6. Source: Topic Nine Test Review, atom-counting practice.",
+    "image": null,
+    "image_alt": null,
+    "type": "Matching",
+    "pairs": [
+      {
+        "term": "Fe₃N₂",
+        "match": "Fe = 3, N = 2"
+      },
+      {
+        "term": "3Fe₃N₂",
+        "match": "Fe = 9, N = 6"
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "section": "Chemical Reactions — Topic Nine Review",
+    "question": "Match all seven items on your teacher’s chemical-change checklist to their meanings.",
+    "feedback": "This is the teacher’s seven-item checklist supplied by the parent. Several clues can occur together. Temperature, color, light, heat, gas, and solid formation are clues to investigate; establishing that a new substance has formed is the defining evidence of chemical change. Source: Topic Nine Test Review, teacher checklist supplied December 14, 2026.",
+    "image": null,
+    "image_alt": null,
+    "type": "Matching",
+    "pairs": [
+      {
+        "term": "A new substance with new properties is created",
+        "match": "The material now has a different chemical identity"
+      },
+      {
+        "term": "There is a temperature change",
+        "match": "The measured temperature rises or falls"
+      },
+      {
+        "term": "The substance changes color",
+        "match": "The material develops a different color"
+      },
+      {
+        "term": "Light is created",
+        "match": "The change produces visible light"
+      },
+      {
+        "term": "Heat is given off",
+        "match": "Thermal energy is released to the surroundings"
+      },
+      {
+        "term": "A new gas is given off",
+        "match": "The reaction produces a gaseous substance"
+      },
+      {
+        "term": "A precipitate is made",
+        "match": "A new insoluble solid forms from a solution"
       }
     ]
   }
